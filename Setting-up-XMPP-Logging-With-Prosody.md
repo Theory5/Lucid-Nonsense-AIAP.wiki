@@ -22,4 +22,6 @@ The path to the postgresql.conf file was different than most websites said:
 
 '/etc/postgresql/9.3/main/postgresql.conf'
 
-then I restarted postgres.
+then I restarted postgres with
+
+'/etc/init.d/postgresql restart'
