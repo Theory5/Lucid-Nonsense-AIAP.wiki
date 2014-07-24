@@ -12,6 +12,10 @@ I will be using Prosody with a Postgres database so the pg_backend created for d
 
 https://prosody.im/doc/configure
 
+you can find the configuration file here:
+
+/etc/prosody/prosody.cfg.lua
+
 Some of the Prosody configuration included things I didn't do yet, so I had to break and do those things, like create a Postgres database (and uncomment out the postgres line for SQL DB's).
 
 **Create a Postgres database**
