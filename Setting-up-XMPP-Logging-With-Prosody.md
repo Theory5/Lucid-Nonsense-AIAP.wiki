@@ -7,3 +7,18 @@ https://prosody.im/doc/install
 I chose Prosody because it was recommended by the guys who built Dionaea, and their back-end will connect to it and parse/sort all the logging information. The logs will be stored in a Postgres database and passed to OSSIM. I want to get as many programs from my honeypots to log via XMPP so I don't have a mess of logging services, and very little needs to be installed on the honeypot for XMPP. 
 
 **Prosody Configuration**
+
+https://prosody.im/doc/configure
+
+Some of the Prosody configuration included things I didn't do yet, so I had to break and do those things, like create a Postgres database (and uncomment out the postgres line for SQL DB's).
+
+**Create a Postgres database**
+
+Since I am using ubuntu, I followed this: https://help.ubuntu.com/community/PostgreSQL
+
+I then changed the port of my postgres server, as I am not using the default ports for anything (except the honeypot programs). 
+
+The path to the postgresql.conf file was different than most websites said:
+
+'/etc/postgresql/9.3/main/postgresql.conf'
+
