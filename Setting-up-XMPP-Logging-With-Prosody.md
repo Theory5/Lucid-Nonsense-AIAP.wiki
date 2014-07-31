@@ -1,5 +1,7 @@
 **XMPP Server Setup**
 
+[XMPP Logging For Dionaea (And Kippo!)](http://carnivore.it/2010/02/10/xmpp_backend): This outlines the current system and code that was written to allow Dionaea and Kippo XMPP logging on a Prosody Server. 
+
 Here is the basic Prosody installation instructions which I followed first. I used the Debian/Ubuntu section.
 
 https://prosody.im/doc/install
