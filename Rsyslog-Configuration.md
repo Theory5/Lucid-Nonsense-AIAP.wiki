@@ -1,101 +1,101 @@
-`#  /etc/rsyslog.conf    Configuration file for rsyslog.
-#
-#                       For more information see
-#                       /usr/share/doc/rsyslog-doc/html/rsyslog_conf.html
-#
-#  Default logging rules can be found in /etc/rsyslog.d/50-default.conf
+# `#  /etc/rsyslog.conf    Configuration file for rsyslog.
+# #
+# #                       For more information see
+# #                       /usr/share/doc/rsyslog-doc/html/rsyslog_conf.html
+# #
+# #  Default logging rules can be found in /etc/rsyslog.d/50-default.conf
 
 
-#################
-#### MODULES ####
-#################
+# #################
+# #### MODULES ####
+# #################
 
-$ModLoad imuxsock # provides support for local system logging
-$ModLoad imklog   # provides kernel logging support
-#$ModLoad immark  # provides --MARK-- message capability
-$ModLoad imtcp
-
-
-# certificate files
-#################
-
-$ModLoad imuxsock # provides support for local system logging
-$ModLoad imklog   # provides kernel logging support
-#$ModLoad immark  # provides --MARK-- message capability
-$ModLoad imtcp
+# $ModLoad imuxsock # provides support for local system logging
+# $ModLoad imklog   # provides kernel logging support
+# #$ModLoad immark  # provides --MARK-- message capability
+# $ModLoad imtcp
 
 
-# certificate files
-#$DefaultNetstreamDriverCAFile ~/sslcert/ca.pem
-#$DefaultNetstreamDriverCertFile ~/sslcert/ca-cert.pem
-#$DefaultNetstreamDriverKeyFile ~/sslcert/server.key
+# # certificate files
+# #################
 
-#$ActionSendStreamDriver gtls # use gtls netstream driver
-#$InputTCPServerStreamDriverMode 1
-#$InputTCPServerStreamDriverAuthMode anon
-#$InputTCPServerRun 1050
-
-# provides UDP syslog reception
-#################
-
-$ModLoad imuxsock # provides support for local system logging
-$ModLoad imklog   # provides kernel logging support
-#$ModLoad immark  # provides --MARK-- message capability
-$ModLoad imtcp
+# $ModLoad imuxsock # provides support for local system logging
+# $ModLoad imklog   # provides kernel logging support
+# #$ModLoad immark  # provides --MARK-- message capability
+# $ModLoad imtcp
 
 
-# certificate files
-#$DefaultNetstreamDriverCAFile ~/sslcert/ca.pem
-#$DefaultNetstreamDriverCertFile ~/sslcert/ca-cert.pem
-#$DefaultNetstreamDriverKeyFile ~/sslcert/server.key
+# # certificate files
+# #$DefaultNetstreamDriverCAFile ~/sslcert/ca.pem
+# #$DefaultNetstreamDriverCertFile ~/sslcert/ca-cert.pem
+# #$DefaultNetstreamDriverKeyFile ~/sslcert/server.key
 
-#$ActionSendStreamDriver gtls # use gtls netstream driver
-#$InputTCPServerStreamDriverMode 1
-#$InputTCPServerStreamDriverAuthMode anon
-#$InputTCPServerRun 1050
+# #$ActionSendStreamDriver gtls # use gtls netstream driver
+# #$InputTCPServerStreamDriverMode 1
+# #$InputTCPServerStreamDriverAuthMode anon
+# #$InputTCPServerRun 1050
 
-# provides UDP syslog reception
-#$ModLoad imudp
-#$UDPServerRun 514
+# # provides UDP syslog reception
+# #################
 
-# provides TCP syslog reception
+# $ModLoad imuxsock # provides support for local system logging
+# $ModLoad imklog   # provides kernel logging support
+# #$ModLoad immark  # provides --MARK-- message capability
+# $ModLoad imtcp
 
-$InputTCPServerRun 60510
+
+# # certificate files
+# #$DefaultNetstreamDriverCAFile ~/sslcert/ca.pem
+# #$DefaultNetstreamDriverCertFile ~/sslcert/ca-cert.pem
+# #$DefaultNetstreamDriverKeyFile ~/sslcert/server.key
+
+# #$ActionSendStreamDriver gtls # use gtls netstream driver
+# #$InputTCPServerStreamDriverMode 1
+# #$InputTCPServerStreamDriverAuthMode anon
+# #$InputTCPServerRun 1050
+
+# # provides UDP syslog reception
+# #$ModLoad imudp
+# #$UDPServerRun 514
+
+# # provides TCP syslog reception
+
+# $InputTCPServerRun 60510
 
 
 
-###########################
-###########################
-#### GLOBAL DIRECTIVES ####
-###########################
+# ###########################
+# ###########################
+# #### GLOBAL DIRECTIVES ####
+# ###########################
 
-#
-# Use traditional timestamp format.
-# To enable high precision timestamps, comment out the following line.
-#
-$ActionFileDefaultTemplate RSYSLOG_TraditionalFileFormat
+# #
+# # Use traditional timestamp format.
+# # To enable high precision timestamps, comment out the following line.
+# #
+# $ActionFileDefaultTemplate RSYSLOG_TraditionalFileFormat
 
-# Filter duplicated messages
-$RepeatedMsgReduction on
+# # Filter duplicated messages
+# $RepeatedMsgReduction on
 
-#
-# Set the default permissions for all log files.
-#
-$FileOwner syslog
-$FileGroup adm
-$FileCreateMode 0640
-$DirCreateMode 0755
-$Umask 0022
+# #
+# # Set the default permissions for all log files.
+# #
+# $FileOwner syslog
+# $FileGroup adm
+# $FileCreateMode 0640
+# $DirCreateMode 0755
+# $Umask 0022
 
-$PrivDropToUser syslog
-$PrivDropToGroup adm
+# $PrivDropToUser syslog
+# $PrivDropToGroup adm
 
-#
-# Where to place spool and state files
-#
-$WorkDirectory /var/spool/rsyslog
+# #
+# # Where to place spool and state files
+# #
+# $WorkDirectory /var/spool/rsyslog
 
-#
-# Include all config files in /etc/rsyslog.d/
+# #
+# # Include all config files in /etc/rsyslog.d/
 
-$IncludeConfig /etc/rsyslog.d/*.conf`
+# $IncludeConfig /etc/rsyslog.d/*.conf`
