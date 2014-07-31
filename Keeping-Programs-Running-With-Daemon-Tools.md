@@ -8,7 +8,7 @@ Next we will setup the runtime environment. The way supervise works (the utility
 
 The Ubuntu provided version of Daemontools does not appear to create a directory on installation so we do it here:
 
-mkdir -p /etc/service
+`mkdir -p /etc/service`
  
 Now we need to make a conf file for booting
 `cd /etc/init/`
