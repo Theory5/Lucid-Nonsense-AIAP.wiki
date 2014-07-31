@@ -35,6 +35,9 @@ http://prosody.im/doc/console
 **Create a Postgres database**
 
 Since I am using ubuntu, I followed this: https://help.ubuntu.com/community/PostgreSQL
+This Postgres database will not be used for Prosody logging as defined in the prosody.conf and Prosody website. That only serves to contain usernames and other information for usage, not full text logging. For this we will use a program that came with Dionaea. 
+
+!!Do not point Prosody to this postgres database in the configuration file!!
 
 I then changed the port of my postgres server, as I am not using the default ports for anything (except the honeypot programs). 
 
