@@ -4,6 +4,12 @@ Here you will find complete documentation on how I learned about, built, configu
 
 **Table of Contents:**
 
+**Informational:**
+
+[Honeypot Sensor Configuration Design Document](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Platform-Honeypot-Sensor-Configuration)
+
+**Instructions:**
+
 [XMPP Backend Logging for Kippo and Dionaea](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Setting-up-XMPP-Logging-With-Prosody)
 
 [Kippo Configurations](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Kippo-Configurations)
