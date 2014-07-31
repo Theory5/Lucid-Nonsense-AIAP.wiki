@@ -6,3 +6,5 @@ NOTE:As always,  andrewmichaelsmith built this script, configured it, tested it,
 
 [Rsyslog Remote Logging](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Rsyslog-Configuration)
 
+After you get all programs you wish to run on your honeypot setup, you need to ensure that this software will run with minimum intervention. Since I am only one person, I am going to be using Daemon Tools to help keep programs running and alert me via errors to basic issues. 
+
