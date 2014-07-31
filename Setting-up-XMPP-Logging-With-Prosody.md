@@ -14,50 +14,24 @@ https://prosody.im/doc/configure
 
 you can find the configuration file here:
 
-/etc/prosody/prosody.cfg.lua
+`/etc/prosody/prosody.cfg.lua`
 
 Some of the Prosody configuration included things I didn't do yet, so I had to break and do those things, like create a Postgres database (and uncomment out the postgres line for SQL DB's).
 
-CHECK THE LOG:
+**Prosodyctl**
+
+Prosody includes a program called Prosodyctl, which you can use to manage, configure and otherwise control Prosody.
+
+Basic Commands:
+prosodyctl status (tells you the status of the prosody server)
+prosodyctl restart (restarts prosody server)
  
-less /var/log/prosody/prosody.log
- 
-***
- 
-apt-get install prosody
- 
-prosodyctl status
- 
-***
-Restart after every config change:
- 
-vi /etc/prosody/prosody.cfg.lua
- 
-prosodyctl restart
- 
-***
-Test for errors in config syntax - if no errors you'll see no output:
- 
-luac -p /etc/prosody/prosody.cfg.lua
- 
-***
 Add new users:
- 
-```
 prosodyctl adduser theory@example.com 
 
-```
  
 http://prosody.im/doc/console
  
-***
-One time SSL config, note wrong dir and names when created:
- 
-```
-openssl req -new -x509 -days 365 -nodes -out "prosody.crt" -keyout "nk.s62.net.key"
-mv prosody.crt nk.s62.net.crt
-mv nk.s62.net.* /etc/prosody/certs/
-
 **Create a Postgres database**
 
 Since I am using ubuntu, I followed this: https://help.ubuntu.com/community/PostgreSQL
@@ -66,8 +40,16 @@ I then changed the port of my postgres server, as I am not using the default por
 
 The path to the postgresql.conf file was different than most websites said:
 
-'/etc/postgresql/9.3/main/postgresql.conf'
+`'/etc/postgresql/9.3/main/postgresql.conf'`
 
 then I restarted postgres with
 
-'/etc/init.d/postgresql restart'
+`'/etc/init.d/postgresql restart'`
+
+**Create a Keypair for Prosody**
+
+One time SSL config, note wrong dir and names when created:
+
+`openssl req -new -x509 -days 365 -nodes -out "prosody.crt" -keyout "example.key"`
+`mv prosody.crt example.crt`
+`mv example.com.* /etc/prosody/certs/`
