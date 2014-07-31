@@ -7,4 +7,4 @@ http://www.rsyslog.com/doc/rsyslog_conf_examples.html
 
 http://stackoverflow.com/questions/10620127/how-to-send-log-to-a-remote-log-server-through-rsyslog
 
-I won't tell you exactly how I set it up (truthfully, I mucked around until it worked decently), but if you have any questions or anything please let me know. My[rsyslog.conf can be found here](https://github.com/Theory5/Lucid-Nonsense-AIAP/blob/master/rsyslog.conf).
+I won't tell you exactly how I set it up (truthfully, I mucked around until it worked decently), but if you have any questions or anything please let me know. [My rsyslog.conf can be found here](https://github.com/Theory5/Lucid-Nonsense-AIAP/blob/master/rsyslog.conf).
