@@ -11,6 +11,7 @@ The Ubuntu provided version of Daemontools does not appear to create a directory
 `mkdir -p /etc/service`
  
 Now we need to make a conf file for booting
+
 `cd /etc/init/`
 
 `touch svscan.conf`
