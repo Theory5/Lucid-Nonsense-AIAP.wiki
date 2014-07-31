@@ -1,101 +1,10 @@
-`#  /etc/rsyslog.conf    Configuration file for rsyslog.
-#
-#                       For more information see
-#                       /usr/share/doc/rsyslog-doc/html/rsyslog_conf.html
-#
-#  Default logging rules can be found in /etc/rsyslog.d/50-default.conf
+**Rsyslog**
+I wanted to be able to send and store all logs (system, application, security) in a single place, and to do that I needed to setup a syslog program that would send the system logs and STDERR to the same place. I had a bit of trouble, but I configured rsyslog using these resources:
 
+http://www.thegeekstuff.com/2012/01/rsyslog-remote-logging/
 
-#################
-#### MODULES ####
-#################
+http://www.rsyslog.com/doc/rsyslog_conf_examples.html
 
-$ModLoad imuxsock # provides support for local system logging
-$ModLoad imklog   # provides kernel logging support
-#$ModLoad immark  # provides --MARK-- message capability
-$ModLoad imtcp
+http://stackoverflow.com/questions/10620127/how-to-send-log-to-a-remote-log-server-through-rsyslog
 
-
-# certificate files
-#################
-
-$ModLoad imuxsock # provides support for local system logging
-$ModLoad imklog   # provides kernel logging support
-#$ModLoad immark  # provides --MARK-- message capability
-$ModLoad imtcp
-
-
-# certificate files
-#$DefaultNetstreamDriverCAFile ~/sslcert/ca.pem
-#$DefaultNetstreamDriverCertFile ~/sslcert/ca-cert.pem
-#$DefaultNetstreamDriverKeyFile ~/sslcert/server.key
-
-#$ActionSendStreamDriver gtls # use gtls netstream driver
-#$InputTCPServerStreamDriverMode 1
-#$InputTCPServerStreamDriverAuthMode anon
-#$InputTCPServerRun 1050
-
-# provides UDP syslog reception
-#################
-
-$ModLoad imuxsock # provides support for local system logging
-$ModLoad imklog   # provides kernel logging support
-#$ModLoad immark  # provides --MARK-- message capability
-$ModLoad imtcp
-
-
-# certificate files
-#$DefaultNetstreamDriverCAFile ~/sslcert/ca.pem
-#$DefaultNetstreamDriverCertFile ~/sslcert/ca-cert.pem
-#$DefaultNetstreamDriverKeyFile ~/sslcert/server.key
-
-#$ActionSendStreamDriver gtls # use gtls netstream driver
-#$InputTCPServerStreamDriverMode 1
-#$InputTCPServerStreamDriverAuthMode anon
-#$InputTCPServerRun 1050
-
-# provides UDP syslog reception
-#$ModLoad imudp
-#$UDPServerRun 514
-
-# provides TCP syslog reception
-
-$InputTCPServerRun 60510
-
-
-
-###########################
-###########################
-#### GLOBAL DIRECTIVES ####
-###########################
-
-#
-# Use traditional timestamp format.
-# To enable high precision timestamps, comment out the following line.
-#
-$ActionFileDefaultTemplate RSYSLOG_TraditionalFileFormat
-
-# Filter duplicated messages
-$RepeatedMsgReduction on
-
-#
-# Set the default permissions for all log files.
-#
-$FileOwner syslog
-$FileGroup adm
-$FileCreateMode 0640
-$DirCreateMode 0755
-$Umask 0022
-
-$PrivDropToUser syslog
-$PrivDropToGroup adm
-
-#
-# Where to place spool and state files
-#
-$WorkDirectory /var/spool/rsyslog
-
-#
-# Include all config files in /etc/rsyslog.d/
-
-$IncludeConfig /etc/rsyslog.d/*.conf`
+I won't tell you exactly how I set it up (truthfully, I mucked around until it worked decently), but if you have any questions or anything please let me know. My[rsyslog.conf can be found here](https://github.com/Theory5/Lucid-Nonsense-AIAP/blob/master/rsyslog.conf).
