@@ -18,6 +18,46 @@ you can find the configuration file here:
 
 Some of the Prosody configuration included things I didn't do yet, so I had to break and do those things, like create a Postgres database (and uncomment out the postgres line for SQL DB's).
 
+CHECK THE LOG:
+ 
+less /var/log/prosody/prosody.log
+ 
+***
+ 
+apt-get install prosody
+ 
+prosodyctl status
+ 
+***
+Restart after every config change:
+ 
+vi /etc/prosody/prosody.cfg.lua
+ 
+prosodyctl restart
+ 
+***
+Test for errors in config syntax - if no errors you'll see no output:
+ 
+luac -p /etc/prosody/prosody.cfg.lua
+ 
+***
+Add new users:
+ 
+```
+prosodyctl adduser theory@example.com 
+
+```
+ 
+http://prosody.im/doc/console
+ 
+***
+One time SSL config, note wrong dir and names when created:
+ 
+```
+openssl req -new -x509 -days 365 -nodes -out "prosody.crt" -keyout "nk.s62.net.key"
+mv prosody.crt nk.s62.net.crt
+mv nk.s62.net.* /etc/prosody/certs/
+
 **Create a Postgres database**
 
 Since I am using ubuntu, I followed this: https://help.ubuntu.com/community/PostgreSQL
