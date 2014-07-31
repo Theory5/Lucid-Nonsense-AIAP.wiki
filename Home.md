@@ -3,4 +3,5 @@ Welcome to the MalwareDetectionPlatform wiki!
 Here you will find complete documentation on how I learned about, built, configure and maintain my entire system. Use this wiki to find complete information on most aspects of this system that cannot be found in other locations.
 
 **Table of Contents:**
+
 [XMPP Backend Logging for Kippo and Dionaea](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Setting-up-XMPP-Logging-With-Prosody)
