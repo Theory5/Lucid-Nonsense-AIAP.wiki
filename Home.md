@@ -5,3 +5,5 @@ Here you will find complete documentation on how I learned about, built, configu
 **Table of Contents:**
 
 [XMPP Backend Logging for Kippo and Dionaea](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Setting-up-XMPP-Logging-With-Prosody)
+
+[Kippo Configurations](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Kippo-Configurations)
