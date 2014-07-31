@@ -12,6 +12,8 @@ Here you will find complete documentation on how I learned about, built, configu
 
 **Instructions:**
 
+[Initial Honeypot Setup](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Honeypot-Inital-Configuration)
+
 [XMPP Backend Logging for Kippo and Dionaea](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Setting-up-XMPP-Logging-With-Prosody)
 
 [Kippo Configurations](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Kippo-Configurations)
