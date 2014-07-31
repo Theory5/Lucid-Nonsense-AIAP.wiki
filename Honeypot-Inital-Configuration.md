@@ -2,4 +2,4 @@ This document hopes to outline what one of my typical standard honeypot systems 
 
 [Honeypot Setup Script Repo](https://github.com/Theory5/honeypot-setup-script)
 
-NOTE:As always,  andrewmichaelsmith built this script, configured it, tested it, and lost hair and sleep because of it. Anything done with this script is simply my piggybacking off of his success. I have linked my fork of this repo because I plan on doing some heavy modifications to ensure that this script is more robust and will fit my needs exactly. As I write this (July 30th 2014) little to no modifications have been made.
+NOTE:As always,  andrewmichaelsmith built this script, configured it, tested it, and lost hair and sleep because of it. Anything done with this script is simply my piggybacking off of his success. He should get your adoration, idolization, and any other type of praise for this script. I have linked my fork of this repo because I plan on doing some heavy modifications to ensure that this script is more robust and will fit my needs exactly. As I write this (July 30th 2014) little to no modifications have been made.
