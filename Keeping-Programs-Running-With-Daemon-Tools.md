@@ -11,26 +11,26 @@ The Ubuntu provided version of Daemontools does not appear to create a directory
 mkdir -p /etc/service
  
 Now we need to make a conf file for booting
-cd /etc/init/
+`cd /etc/init/`
 
-touch svscan.conf
+`touch svscan.conf`
  
 Then we treat it like a cron process
  
-echo "start on runlevel [2345]" > svscan.conf
+`echo "start on runlevel [2345]" > svscan.conf`
 
-echo "" >> svscan.conf
+`echo "" >> svscan.conf`
 
-echo "expect fork" >> svscan.conf
+`echo "expect fork" >> svscan.conf`
 
-echo "respawn" >> svscan.conf
+`echo "respawn" >> svscan.conf`
 
-echo "exec svscanboot" >> svscan.conf
+`echo "exec svscanboot" >> svscan.conf`
  
-service svscan start
+`service svscan start`
 
-echo "complete"
+`echo "complete"`
 
-cd $BASE_DIR
+`cd $BASE_DIR`
 
 I got these commands from this [Little Script](https://gist.github.com/gregory80/563598)
