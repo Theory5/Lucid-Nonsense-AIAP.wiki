@@ -6,6 +6,8 @@ Here you will find complete documentation on how I learned about, built, configu
 
 **Informational:**
 
+[Original JWU Proposal](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Advanced-Malware-Detection-Platform-Proposal) Please note that this proposal sparked the preliminary idea, and it's undergone some radical changes since. 
+
 [Honeypot Sensor Configuration Design Document](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Platform-Honeypot-Sensor-Configuration)
 
 **Instructions:**
