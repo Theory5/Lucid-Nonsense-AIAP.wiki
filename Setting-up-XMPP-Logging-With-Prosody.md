@@ -61,13 +61,14 @@ One time SSL config, note wrong dir and names when created:
 
 Add the cert & the private key:
 
-`mv prosody.crt example.crt`
-`mv example.* /etc/prosody/certs/`
+`mv prosody.crt /etc/prosody/certs/`
+
+`mv example.key /etc/prosody/certs/`
 
 Add the path's to the configuration file here:
 
 `ssl = {
-        key = "/etc/prosody/certs/localhost.key";
-        certificate = "/etc/prosody/certs/localhost.crt";
+        key = "/etc/prosody/certs/example.key";
+        certificate = "/etc/prosody/certs/prosody.crt";
 }`
 
