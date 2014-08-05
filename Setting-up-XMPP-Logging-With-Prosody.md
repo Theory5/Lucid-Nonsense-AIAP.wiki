@@ -51,10 +51,23 @@ then I restarted postgres with
 
 `'/etc/init.d/postgresql restart'`
 
-**Create a Keypair for Prosody**
+**Create & Adding Keypair for Prosody**
 
 One time SSL config, note wrong dir and names when created:
 
 `openssl req -new -x509 -days 365 -nodes -out "prosody.crt" -keyout "example.key"`
+
+**To add it to your prosody server:**
+
+Add the cert & the private key:
+
 `mv prosody.crt example.crt`
-`mv example.com.* /etc/prosody/certs/`
+`mv example.* /etc/prosody/certs/`
+
+Add the path's to the configuration file here:
+
+`ssl = {
+        key = "/etc/prosody/certs/localhost.key";
+        certificate = "/etc/prosody/certs/localhost.crt";
+}`
+
