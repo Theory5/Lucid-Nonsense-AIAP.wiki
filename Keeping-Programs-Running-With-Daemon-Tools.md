@@ -33,3 +33,11 @@ Now start the service:
 `service svscan start`
 
 I got these commands from this [Little Script](https://gist.github.com/gregory80/563598)
+
+Now that you have your Supervise/Svscan setup, you will want to tell Supervise what programs you wish to keep running.
+
+To start, cd into /etc/service
+
+Now, create a new directory, one for each program you wish to keep running
+
+Now, cd into each new directory, and create a ./run file, which Supervise will use to start each program.
