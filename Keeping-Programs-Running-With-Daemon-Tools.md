@@ -28,10 +28,8 @@ Then we treat it like a cron process
 
 `echo "exec svscanboot" >> svscan.conf`
  
+Now start the service: 
+
 `service svscan start`
-
-`echo "complete"`
-
-`cd $BASE_DIR`
 
 I got these commands from this [Little Script](https://gist.github.com/gregory80/563598)
