@@ -1,3 +1,5 @@
+NOTE TO MYSELF: Whether I am just an idiot, or there are legitimate issues, I am unable to setup XMPP logging to prosody via kippo and dionaea. Until I can get a test version working, I am going to disable prosody and setup mysql logging for both systems, which are both able to log that way. Please see the relevant information until I remove this note.
+
 **XMPP Server Setup**
 
 [XMPP Logging For Dionaea (And Kippo!)](http://carnivore.it/2010/02/10/xmpp_backend): This outlines the current system and code that was written to allow Dionaea and Kippo XMPP logging on a Prosody Server. 
