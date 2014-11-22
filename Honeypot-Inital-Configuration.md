@@ -7,6 +7,7 @@ This document hopes to outline what one of my typical standard honeypot systems 
 NOTE:As always,  andrewmichaelsmith built this script, configured it, tested it, and lost hair and sleep because of it. Anything done with this script is simply my piggybacking off of his success. He should get your adoration, idolization, and any other type of praise for this script. I have linked my fork of this repo because I plan on doing some heavy modifications to ensure that this script is more robust and will fit my needs exactly. As I write this (July 30th 2014) little to no modifications have been made.
 
 **Rsyslog Remote Logging**
+
 **NOTE:** This method is obsolete. Please refer to "logstash" setup/configuration in the ELK stack group.
 
 [Rsyslog Remote Logging](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Rsyslog-Configuration)
