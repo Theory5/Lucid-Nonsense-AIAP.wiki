@@ -17,3 +17,6 @@ NOTE:As always,  andrewmichaelsmith built this script, configured it, tested it,
 After you get all programs you wish to run on your honeypot setup, you need to ensure that this software will run with minimum intervention. Since I am only one person, I am going to be using Daemon Tools to help keep programs running and alert me via errors to basic issues. 
 
 [Keep Programs Running With Daemon Tools](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Keeping-Programs-Running-With-Daemon-Tools)
+
+**Logstash-forwarder**
+[Logstash-forwarder Configurations](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Logstash-forwarder-configuration)
