@@ -1,0 +1,1 @@
+Remember to specify the EXACT path under the "DAEMON" field in the /etc/init.d/logstash-forwarder script, just specifying the general path prevents it from working!
