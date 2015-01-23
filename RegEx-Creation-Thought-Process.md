@@ -19,17 +19,17 @@ So now I am constructing a new pattern based upon the old one. I replaced `\d+` 
 
 Now, I am constructing the first portion, which has to parse more data. The data it'll parse is. Ignore the line breaks, those allow me to see each portion in a "section" so I can build the regex incrimentally. It helps to not stress my brain out. Also, unless I made a typo, each case is set the exact way it is in the log event:
 
-`[|SSHService|ssh-connection|on|HoneyPotTransport|]`
+[|SSHService|ssh-connection|on|HoneyPotTransport|]
 
-            `|ssh-userauth|`
+            |ssh-userauth|
 
-                 `OR`
+                 OR
 
-`[kippo.core.ssh.HoneyPotSSHFactory]`
+[kippo.core.ssh.HoneyPotSSHFactory]
 
-                 `OR`
+                 OR
 
-                `[-]`
+                [-]
 
 What may not be as obvious to your brain as it is to mine from the diagram above is that the "ssh-connection" and "ssh-userauth" are the only interchangable portions from that service type, so I don't want to have to ad a whole other "OR" section, I just want the system to know that it can be either userauth or connection.
 
