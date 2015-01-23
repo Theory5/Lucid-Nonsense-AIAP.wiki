@@ -17,7 +17,7 @@ This was a grok filter I pulled from a very informative website on parsing Kippo
 
 So now I am constructing a new pattern based upon the old one. I replaced `\d+` with (?<number>\d+) which solves the issue of that portion not working when the full pattern is used. 
 
-Now, I am constructing the first portion, which has to parse more data. The data it'll parse is. Ignore the line breaks, those allow me to see each portion in a "section" so I can build the regex incrimentally. It helps to not stress my brain out. Also, unless I made a typo, each case is set the exact way it is in the log event:
+Now, I am constructing the first portion, which has to parse more data. The data it'll parse is. Ignore the line breaks, those allow me to see each portion in a "section" so I can build the regex incrimentally. It helps to not stress my brain out. The | are NOT related to the | character in regex's, unless specified. Also, unless I made a typo, each case is set the exact way it is in the log event:
 
 [|SSHService|ssh-connection|on|HoneyPotTransport|]
 
