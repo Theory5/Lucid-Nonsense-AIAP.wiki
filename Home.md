@@ -18,6 +18,7 @@ Note: Due to trial and error, and readjusting the scope of this project every so
 
 [Kippo Configurations](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Kippo-Configurations)
 
+[RegEx Creation Thought Process](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/RegEx-Creation-Thought-Process)
 
 **Obsolete/phased out methods:**
 
