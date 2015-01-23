@@ -31,5 +31,5 @@ Now, I am constructing the first portion, which has to parse more data. The data
 
                 [-]
 
-What may not be as obvious to your brain as it is to mine from the diagram above is that the "ssh-connection" and "ssh-userauth" are the only interchangable portions from that service type, so I don't want to have to ad a whole other "OR" section, I just want the system to know that it can be either userauth or connection.
+What may not be as obvious to your brain as it is to mine from the diagram above is that the "ssh-connection" and "ssh-userauth" are the only interchangable portions from that service type, so I don't want to have to add a whole other "OR" section, I just want the system to know that it can be either userauth or connection.
 
