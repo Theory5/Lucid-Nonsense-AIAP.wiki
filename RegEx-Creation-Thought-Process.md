@@ -15,7 +15,7 @@ This was a grok filter I pulled from a very informative website on parsing Kippo
 1. The "SSHService ssh-userauth on HoneyPotTransport" now only applies to a single log event type. There are multiple log event types for Kippo that use this format with different words, or trundcated versions of this type. 
 2. `\d+` works fine by itself for finding numbers greater than "0" but stops working the second you put it in the debugger with the rest of the pattern. 
 
-So now I am constructing a new pattern based upon the old one. I replaced `\d+` with (?<number>\d+) which solves the issue of that portion not working when the full pattern is used. 
+So now I am constructing a new pattern based upon the old one. I replaced `\d+` with `(?<number>\d+)` which solves the issue of that portion not working when the full pattern is used. 
 
 Now, I am constructing the first portion, which has to parse more data. The data it'll parse is. Ignore the line breaks, those allow me to see each portion in a "section" so I can build the regex incrimentally. It helps to not stress my brain out. The | are NOT related to the | character in regex's, unless specified. Also, unless I made a typo, each case is set the exact way it is in the log event:
 
