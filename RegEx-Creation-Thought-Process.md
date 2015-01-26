@@ -34,3 +34,17 @@ Now, I am constructing the first portion, which has to parse more data. The data
 What may not be as obvious to your brain as it is to mine from the diagram above is that the "ssh-connection" and "ssh-userauth" are the only interchangable portions from that service type, so I don't want to have to add a whole other "OR" section, I just want the system to know that it can be either userauth or connection.
 
 I also learned that spaces must be considered as well, so the above diagram isn't 100% accurate, as the first one has spaces between each word or phrase. 
+
+Utilizing this regex debugger, I've crafted this:
+
+`\[(SSHService\s(ssh-connection|ssh-userauth)\son\sHoneyPotTransport|kippo.core.ssh.HoneyPotSSHFactory|-),(?<number>\d+),%{IP:src_ip>}\]`
+
+Unfortunately, I'm still not done yet. I've got the first bit, which is 
+
+`(SSHService\s(ssh-connection|ssh-userauth)\son\sHoneyPotTransport|kippo.core.ssh.HoneyPotSSHFactory|-)`
+
+and will only hit on what we've discovered are the only event types named in the log events. 
+
+But when I add the rest, it breaks and refuse to match anything.
+
+
