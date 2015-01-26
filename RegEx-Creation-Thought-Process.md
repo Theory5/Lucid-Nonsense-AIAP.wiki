@@ -35,7 +35,7 @@ What may not be as obvious to your brain as it is to mine from the diagram above
 
 I also learned that spaces must be considered as well, so the above diagram isn't 100% accurate, as the first one has spaces between each word or phrase. 
 
-Utilizing this regex debugger, I've crafted this:
+Utilizing this regex debugger (http://rubular.com/), I've crafted this:
 
 `\[(SSHService\s(ssh-connection|ssh-userauth)\son\sHoneyPotTransport|kippo.core.ssh.HoneyPotSSHFactory|-),(?<number>\d+),%{IP:src_ip>}\]`
 
@@ -46,5 +46,5 @@ Unfortunately, I'm still not done yet. I've got the first bit, which is
 and will only hit on what we've discovered are the only event types named in the log events. 
 
 But when I add the rest, it breaks and refuse to match anything.
-
+The regex debugger is for perl, however I think regex's are supposed to be "generic" enough I can use that then port it over to the grok debugger with little to no modifications (I REALLY hope that's the case). I've stopped using it right now as I realized that it probably won't understand the last bit, which focuses on the IP. 
 
