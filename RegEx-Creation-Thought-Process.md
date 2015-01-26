@@ -51,3 +51,9 @@ The regex debugger is for perl, however I think regex's are supposed to be "gene
 So this works for everything except defining the event types:
 
 `\[(SSHService\s(ssh-connection|ssh-userauth)\son\sHoneyPotTransport|HoneyPotTransport|kippo.core.ssh.HoneyPotSSHFactory|-),(?<number>\d+),%{IP:src_ip>}\]`
+
+By adding this:
+
+\[(?<SSHType>SSHService\s(ssh-connection|ssh-userauth)\son\sHoneyPotTransport|HoneyPotTransport|kippo.core.ssh.HoneyPotSSHFactory|-),(?<number>\d+),%{IP:src_ip>}\]
+
+It suddenly works! The "SSHType" bit can be changed to whatever you feel like.
