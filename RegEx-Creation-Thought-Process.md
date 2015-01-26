@@ -48,3 +48,6 @@ and will only hit on what we've discovered are the only event types named in the
 But when I add the rest, it breaks and refuse to match anything.
 The regex debugger is for perl, however I think regex's are supposed to be "generic" enough I can use that then port it over to the grok debugger with little to no modifications (I REALLY hope that's the case). I've stopped using it right now as I realized that it probably won't understand the last bit, which focuses on the IP. The grok debugger is still not able to properly parse them.
 
+So this works for everything except defining the event types:
+
+`\[(SSHService\s(ssh-connection|ssh-userauth)\son\sHoneyPotTransport|HoneyPotTransport|kippo.core.ssh.HoneyPotSSHFactory|-),(?<number>\d+),%{IP:src_ip>}\]`
