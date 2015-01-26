@@ -37,11 +37,11 @@ I also learned that spaces must be considered as well, so the above diagram isn'
 
 Utilizing this regex debugger (http://rubular.com/), I've crafted this:
 
-`\[(SSHService\s(ssh-connection|ssh-userauth)\son\sHoneyPotTransport|kippo.core.ssh.HoneyPotSSHFactory|-),(?<number>\d+),%{IP:src_ip>}\]`
+`\[(SSHService\s(ssh-connection|ssh-userauth)\son\sHoneyPotTransport|HoneyPotTransport|kippo.core.ssh.HoneyPotSSHFactory|-),(?<number>\d+),%{IP:src_ip>}\]`
 
 Unfortunately, I'm still not done yet. I've got the first bit, which is 
 
-`(SSHService\s(ssh-connection|ssh-userauth)\son\sHoneyPotTransport|kippo.core.ssh.HoneyPotSSHFactory|-)`
+`(SSHService\s(ssh-connection|ssh-userauth)\son\sHoneyPotTransport|HoneyPotTransport|kippo.core.ssh.HoneyPotSSHFactory|-)`
 
 and will only hit on what we've discovered are the only event types named in the log events. 
 
