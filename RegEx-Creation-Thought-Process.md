@@ -57,3 +57,17 @@ By adding this:
 `\[(?<SSHType>SSHService\s(ssh-connection|ssh-userauth)\son\sHoneyPotTransport|HoneyPotTransport|kippo.core.ssh.HoneyPotSSHFactory|-),(?<number>\d+),%{IP:src_ip>}\]`
 
 It suddenly works! The "SSHType" bit can be changed to whatever you feel like.
+
+**Kippo Message**
+In this section, I am tackling the custom Kippo message regex. I have my work cut out for me, as the current regex for this only looks for a certain message, and doesn't appear to add others. The good thing is it already parses the username and password used in the login attempt, so I don't need to write a new thing for that. 
+
+Starting off with this:
+`KIPPO_MSG_LOGIN login\sattempt\s\[(?<src_user>\S+)/(?<src_pwd>\S+)\]\s(?<outcome>succeeded|failed)`
+
+I quickly learned that the Login Attempt portion isn't actually recorded, just the rest. Since I want this regex to first identify the message type (in some cases, this message type is simply the message itself, like "NEW KEYS") I will need to add an identifier section. 
+
+In this example, I labelled it the "message category".
+
+`(?<message category>\login\sattempt\s)\[(?<src_user>\S+)/(?<src_pwd>\S+)\]\s(?<outcome>succeeded|failed)`
+
+In different messages, the category may also be the message itself. Currently, I see no reason to duplicate the message body if it's the same as the category.
