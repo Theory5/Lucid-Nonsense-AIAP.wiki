@@ -9,3 +9,6 @@ Logstash
 
 Other:
 Logstash-Forwarder
+
+**Remember**:
+Add the actual path to the logstash and logstash-forwarder /etc/init.d/ configuration files, or else they won't start with those settings on boot.
