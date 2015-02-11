@@ -20,6 +20,8 @@ Note: Due to trial and error, and readjusting the scope of this project every so
 
 [RegEx Creation Thought Process](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/RegEx-Creation-Thought-Process)
 
+[Disaster Recovery](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Disaster-Recovery)
+
 **Obsolete/phased out methods:**
 
 [XMPP Backend Logging for Kippo and Dionaea](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Setting-up-XMPP-Logging-With-Prosody)
