@@ -22,6 +22,10 @@ Note: Due to trial and error, and readjusting the scope of this project every so
 
 [Disaster Recovery](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Disaster-Recovery)
 
+[Development Plan](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Project-Strategic-Devlopment-Plan)
+
+
+
 **Obsolete/phased out methods:**
 
 [XMPP Backend Logging for Kippo and Dionaea](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Setting-up-XMPP-Logging-With-Prosody)
