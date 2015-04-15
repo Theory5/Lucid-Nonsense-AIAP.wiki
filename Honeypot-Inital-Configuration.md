@@ -25,3 +25,7 @@ After you get all programs you wish to run on your honeypot setup, you need to e
 **Bro-IDS**
 
 [Bro-IDS Configurations](https://github.com/Theory5/Lucid-Nonsense-AIAP/wiki/Bro-ids-Configurations)
+
+[Certificate Configurations for Logstash]
+
+https://github.com/elastic/logstash-forwarder/issues/230
